@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Profile Info</title>
+    <meta name="description" content="A brief description of my webpage for search engines.">
+    <meta name="keywords" content="html, css, javascript, web development">
+    <meta name="author" content="Your Name">
+    <!-- <link rel="stylesheet" href="/css/style.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <script src="/scripts.js" defer></script> -->
+    <script src="/js/site.js"></script>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <header class="bg-transparent p-3">
+                <div class="row">
+                </div>
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="/">My Dashboard</a>
+
+                        <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                            aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="/">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/about.html">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/profilesearch">Profile</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/login.html">Login</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </div> 
+    </div> 
+
+    <div class="container-fluid">
+        <div class="container mt-4">
+
+            <h2 class="mb-4">Personnel Information</h2>
+
+            <!-- ========================================= -->
+            <!-- Basic Information -->
+            <!-- ========================================= -->
+
+            <div id="basicSection" class="card mb-3">
+
+                <div class="card-header d-flex justify-content-between align-items-center">
+
+                    <strong>Basic Information</strong>
+
+                    <button
+                        id="basicCollapseBtn"
+                        class="btn btn-sm btn-outline-secondary"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#basicBody">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+                <div id="basicBody" class="collapse show">
+
+                    <div class="card-body">
+
+                        <div class="row">
+
+                            <div class="col-md-4 mb-3">
+                                <label>First Name</label>
+                                <input id="firstName" class="form-control" disabled>
+                            </div>
+
+                            <div class="col-md-4 mb-3">
+                                <label>Middle Name</label>
+                                <input id="middleName" class="form-control" disabled>
+                            </div>
+
+                            <div class="col-md-4 mb-3">
+                                <label>Last Name</label>
+                                <input id="lastName" class="form-control" disabled>
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+                                <label>Email</label>
+                                <input id="email" class="form-control" disabled>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label>Phone</label>
+                                <input id="phone" class="form-control" disabled>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Core Competencies -->
+            <!-- ========================================= -->
+
+            <div id="competencySection" class="card mb-3">
+
+                <div class="card-header d-flex justify-content-between align-items-center">
+
+                    <strong>Core Competencies</strong>
+
+                    <button
+                        id="competencyCollapseBtn"
+                        class="btn btn-sm btn-outline-secondary"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#competencyBody">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+                <div id="competencyBody" class="collapse show">
+
+                    <div class="card-body">
+
+                        <div id="competencies"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Technical Expertise -->
+            <!-- ========================================= -->
+
+            <div id="expertiseSection" class="card mb-3">
+
+                <div class="card-header d-flex justify-content-between align-items-center">
+
+                    <strong>Technical Expertise</strong>
+
+                    <button
+                        id="expertiseCollapseBtn"
+                        class="btn btn-sm btn-outline-secondary"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#expertiseBody">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+                <div id="expertiseBody" class="collapse show">
+
+                    <div class="card-body">
+
+                        <div id="technicalExpertise"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Technology Experience -->
+            <!-- ========================================= -->
+
+            <div id="technologySection" class="card mb-3">
+
+                <div class="card-header d-flex justify-content-between align-items-center">
+
+                    <strong>Technology Experience</strong>
+
+                    <button
+                        id="technologyCollapseBtn"
+                        class="btn btn-sm btn-outline-secondary"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#technologyBody">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+                <div id="technologyBody" class="collapse show">
+
+                    <div class="card-body">
+
+                        <div id="technologyExperience"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- Education -->
+            <!-- ========================================= -->
+
+            <div id="educationSection" class="card mb-3">
+
+                <div class="card-header d-flex justify-content-between align-items-center">
+
+                    <strong>Education</strong>
+
+                    <button
+                        id="educationCollapseBtn"
+                        class="btn btn-sm btn-outline-secondary"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#educationBody">
+
+                        ▼
+
+                    </button>
+
+                </div>
+
+                <div id="educationBody" class="collapse show">
+
+                    <div class="card-body">
+
+                        <div id="education"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+<script>
+window.onload = async () => {
+
+    const response = await fetch("/person");
+
+    if (!response.ok)
+        return;
+
+    const person = await response.json();
+
+    populatePerson(person);
+};
+
+async function loadPerson()
+{
+    const response =
+        await fetch("/person");
+
+    if(!response.ok)
+    {
+        alert("No person information found.");
+        return;
+    }
+
+    const person =
+        await response.json();
+
+    populatePerson(person);
+}
+
+function populatePerson(person)
+{
+    populateBasic(person);
+
+    populateCompetencies(person.coreCompetencies);
+
+    populateTechnicalExpertise(person.technicalExpertiseList);
+
+    populateTechnology(person.technologyExperienceList);
+
+    populateEducation(person.personEducationList);
+}
+
+function populateBasic(person)
+{
+    document.getElementById("firstName").value = person.firstName ?? "";
+
+    document.getElementById("middleName").value = person.middleName ?? "";
+
+    document.getElementById("lastName").value = person.lastName ?? "";
+
+    document.getElementById("email").value = person.email ?? "";
+
+    document.getElementById("phone").value = person.phone ?? "";
+
+    toggleSection(
+        "basicSection",
+        true
+    );
+}
+
+function populateCompetencies(list)
+{
+    const div = document.getElementById("competencies");
+
+    div.innerHTML = "";
+
+    if (!list || list.length === 0)
+    {
+        toggleSection("competencySection", false);
+        return;
+    }
+
+    list.forEach(item =>
+    {
+        div.innerHTML += `
+
+            <div class="mb-3">
+
+                <h5>${item.title}</h5>
+
+                <ul>
+
+                    ${item.skills.map(x=>`<li>${x}</li>`).join("")}
+
+                </ul>
+
+            </div>
+
+        `;
+    });
+
+    toggleSection("competencySection", true);
+}
+
+function populateTechnicalExpertise(list)
+{
+    const div = document.getElementById("technicalExpertise");
+
+    div.innerHTML = "";
+
+    if(!list || list.length===0)
+    {
+        toggleSection("expertiseSection",false);
+        return;
+    }
+
+    list.forEach(item=>{
+
+        div.innerHTML += `
+
+            <div class="mb-3">
+
+                <h5>${item.title}</h5>
+
+                <p>${item.description}</p>
+
+            </div>
+
+        `;
+
+    });
+
+    toggleSection("expertiseSection",true);
+}
+
+function populateTechnology(list)
+{
+    const div =
+        document.getElementById("technologyExperience");
+
+    div.innerHTML="";
+
+    if(!list || list.length===0)
+    {
+        toggleSection("technologySection",false);
+        return;
+    }
+
+    list.forEach(item=>{
+
+        div.innerHTML +=
+        `<span class="badge bg-primary me-2 mb-2">
+
+            ${item.technologyName}
+
+        </span>`;
+
+    });
+
+    toggleSection("technologySection",true);
+}
+
+function populateEducation(list)
+{
+    const div =
+        document.getElementById("education");
+
+    div.innerHTML="";
+
+    if(!list || list.length===0)
+    {
+        toggleSection("educationSection",false);
+        return;
+    }
+
+    list.forEach(item=>{
+
+        div.innerHTML += `
+
+            <div class="mb-4">
+
+                <h5>${item.degree}</h5>
+
+                <h6>${item.instituteName}</h6>
+
+                <p>
+
+                    ${item.startDate} - ${item.endDate}
+
+                </p>
+
+            </div>
+
+        `;
+
+    });
+
+    toggleSection("educationSection",true);
+}
+
+function toggleSection(sectionId, hasData)
+{
+    const section =
+        document.getElementById(sectionId);
+
+    section.style.display =
+        hasData ? "block" : "none";
+}
+
+
+</script>
+</body>

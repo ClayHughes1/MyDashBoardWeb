@@ -1,0 +1,110 @@
+/* Basic Reset/Normalization (optional but recommended) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding and border are included in element's total width and height */
+}
+
+/* Body Styles */
+body {
+    padding: 25px;
+    font-family: Arial, sans-serif; /* Sets a default font */
+    line-height: 1.6; /* Sets line spacing */
+    color: #fff; /* Sets default text color */
+    background-color: #000; /* Sets a light background color */
+}
+
+/* Header Styles */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.5em; /* Adds space below headings */
+    color: #333;
+}
+
+/* Paragraph Styles */
+p {
+    margin-bottom: 1em; /* Adds space below paragraphs */
+}
+
+/* Link Styles */
+a {
+    color: #007bff; /* Sets link color */
+    text-decoration: none; /* Removes underline from links */
+}
+
+a:hover {
+    text-decoration: underline; /* Adds underline on hover */
+}
+
+/* Example Class Styles */
+.container {
+    width: 80%; /* Sets width for a container element */
+    margin: 0 auto; /* Centers the container horizontally */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px; /* Rounds the corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+/* Example ID Style */
+#main-header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+}
+.f-white{
+    color: #fff;
+}
+.bb-white{
+    border-bottom-style: solid; 
+    border-bottom-color: #fff;
+    border-bottom-width: thin;
+}
+
+.my-cursive-text {
+    font-family: "Brush Script MT", "Segoe Script", "Snell Roundhand", Gabriola, cursive;
+}
+
+.img-header{
+    width: 4em;
+    height: 4em;
+}
+
+.rotate-image {
+
+    /* Adjust the angle as needed */
+    transform: rotate(45deg);
+    margin-top: 100px;
+}
+
+.bg-transparent
+{
+    background-color: transparent;
+}
+
+.play-icon {
+    color: green; /* Optional: Style the icon with CSS */
+    cursor: pointer; /* Optional: Makes it look clickable */
+}
+.mrg-right-10{
+    margin-right: 10px;
+}
+
+.content-overlay {
+    position: relative; /* Or absolute, depending on desired behavior */
+    width: 100%;
+    height: 100%;
+    display: flex; /* Use flexbox for easy centering of content */
+    align-items: center; /* Vertically center content */
+    justify-content: center; /* Horizontally center content */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay for readability */
+    z-index: 1; /* Places content above the video */
+}
+.mt-10{
+    margin-top: 10px;
+}
+
+/* #displayEvents {
+    display: none; 
+} */
+
